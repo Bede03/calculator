@@ -35,6 +35,7 @@ body{
     border-radius: 10px;
     border: none;
     font-size: 25px;
+    flex-wrap: wrap;
 }
 .cal-buttons-body{
     width: 90%;
@@ -72,6 +73,9 @@ button{
 button:hover{
     background-color: lightgray;
     border: 1px solid lightgray;
+}
+input[type=number]::-webkit-inner-spin-button{
+    -webkit-appearance: none;
 }
 @media (max-width:1024px){
     .container{
